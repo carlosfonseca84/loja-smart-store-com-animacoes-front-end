@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Smart Wach</title>
+</head>
+<body data-page="home">
+    <header class="header-site">
+        <div class="logo">Smart Store</div>
+         <nav>
+            <ul>
+                <li><a href="index.html" target="_self">Home</a></li>
+                <li><a href="products.html"  target="_self">Products</a></li>
+                <li><a href="contact.html" target="_self">Contact</a></li>
+                <li><a href="contact.html" target="_self"> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart-check" viewBox="0 0 16 16">
+  <path d="M11.354 6.354a.5.5 0 0 0-.708-.708L8 8.293 6.854 7.146a.5.5 0 1 0-.708.708l1.5 1.5a.5.5 0 0 0 .708 0z"/>
+  <path d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0"/>
+</svg></a></li>
+            </ul>
+         </nav>
+    </header>
+
+    <main  class="container">
+<div class="tech-circle"> 
+
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+</div>
+
+<div class="list-itens">
+    <div class="item active">
+
+        <div class="product-img">
+        <img src="assets/img/apple-watch.png" alt="apple-watch">
+        </div>
+        <div class="content">
+           <p class="product-tag">novo lançamento</p>
+           <p class="product-name">Apple Watch Series 10</p>
+           <p class="description">
+            O Apple Watch Series 10 apresenta um design elegante e moderno, com uma tela maior e mais brilhante que oferece uma experiência visual imersiva,proporcionando desempenho rápido e eficiente, permitindo que você execute aplicativos e tarefas com facilidade.
+           </p>
+
+           <button class="btn">saiba mais</button>
+        </div>
+    </div>
+    <div class="item">
+
+        <div class="product-img">
+        <img src="assets/img/air-pods.png" alt="air-pods">
+        </div>
+        <div class="content">
+           <p class="product-tag">novo lançamento</p>
+           <p class="product-name">Air-Pods</p>
+           <p class="description">
+            Os AirPods oferecem uma experiência de áudio superior com cancelamento de ruído ativo e som espacial. Com uma bateria que dura até 24 horas, você pode ouvir suas músicas favoritas por horas sem precisar recarregar.
+           </p>
+
+           <button class="btn">saiba mais</button>
+        </div>
+    </div>
+    <div class="item">
+
+        <div class="product-img">
+        <img src="assets/img/vision-pro.png" alt="vision-pro">
+        </div>
+        <div class="content">
+           <p class="product-tag">novo lançamento</p>
+           <p class="product-name">Vision Pro</p>
+           <p class="description">
+            O Vision Pro é um dispositivo de realidade aumentada que combina o mundo digital com o físico. Com uma tela de alta resolução e sensores avançados, ele oferece uma experiência imersiva para jogos, trabalho e entretenimento.
+           </p>
+
+           <button class="btn">saiba mais</button>
+        </div>
+    </div>
+</div>
+
+</div>
+
+<div class="arrows">
+
+<button class="arrow-btn" id="prev">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+  <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+</svg>
+</button>
+<button class="arrow-btn" id="next">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+  <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+</svg>
+</svg>
+</button>
+</div>
+<div class="indicators">
+    <div class="numbers">01</div>
+    <div  class="dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+    </div>
+</div>
+
+    </main>
+    <footer class="my-footer">
+    
+    </footer>
+    
+    <script type="module" src="app.js"></script>
+    <script type="module" src="pages/products.js"></script>
+</body>
+</html>

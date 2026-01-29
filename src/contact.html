@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./pages/css/contact.css">
+     <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body  id="body">
+
+     <header class="header-site"  >
+        <div class="logo">Smart Store</div>
+         <nav>
+            <ul>
+                <li><a href="index.html" target="_self">Home</a></li>
+                <li><a href="products.html" >Products</a></li>
+                <li><a href="contact.html" target="_self">Contact</a></li>
+                <li><a href="contact.html" target="_self"> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart-check" viewBox="0 0 16 16">
+  <path d="M11.354 6.354a.5.5 0 0 0-.708-.708L8 8.293 6.854 7.146a.5.5 0 1 0-.708.708l1.5 1.5a.5.5 0 0 0 .708 0z"/>
+  <path d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0"/>
+</svg> </a></li>
+            </ul>
+         </nav>
+      </header>
+       
+      <main class="contact-main">
+  <section class="contact-container">
+    <div class="contact-text">
+      <h1>Fale com a gente</h1>
+      <p>
+        Tem dúvidas sobre nossos produtos tech, pedidos ou suporte?
+        Preencha o formulário e nossa equipe entra em contato rapidinho 🚀
+      </p>
+    </div>
+
+    <form class="contact-form">
+      <div class="form-group">
+        <label for="name">Nome completo</label>
+        <input type="text" id="name" name="name" placeholder="Seu nome" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Assunto</label>
+        <select id="subject" name="subject" required>
+          <option value="">Selecione um assunto</option>
+          <option value="pedido">Dúvidas sobre pedido</option>
+          <option value="produto">Informações de produto</option>
+          <option value="garantia">Garantia / Suporte</option>
+          <option value="outros">Outros</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Mensagem</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="Digite sua mensagem..."
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="btn-submit">
+        Enviar mensagem
+      </button>
+    </form>
+  </section>
+</main>
+
+      
+    <footer class="my-footer">
+        
+    </footer>
+    <script type="module" src="pages/products.js"></script>
+</body>
+</html>
